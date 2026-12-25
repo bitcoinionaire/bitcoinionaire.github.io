@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does It Take Bitcoin? Check a Luxury Company</title>
+<meta name="description" content="Type the name of a hotel, jeweller, jet broker or watch dealer to see whether its own website says it takes crypto, and when we last checked.">
+<link rel="canonical" href="https://bitcoinionaire.github.io/check.html">
+<style>body{font:17px/1.6 Georgia,serif;color:#1a1a1a;background:#f6f1e7;margin:0}main{max-width:620px;margin:0 auto;padding:28px 20px}h1{font-weight:500;font-size:28px;line-height:1.2;margin:0 0 14px}a{color:#7a1f2b}label{display:block;font-size:15px;margin-bottom:6px}input{width:100%;box-sizing:border-box;font:inherit;padding:12px;border:1px solid #b9ad95;background:#fff;color:#1a1a1a}input:focus-visible{outline:2px solid #7a1f2b;outline-offset:2px}ul{list-style:none;padding:0;margin:18px 0}li{border-top:1px solid #d9d0be;padding:12px 0}.s{display:block;font-size:15px;color:#4d473e}small{color:#5d574e}pre{white-space:pre-wrap;background:#fff;border:1px solid #d9d0be;padding:12px;font-size:13px}</style></head>
+<body><main><h1>Does it take Bitcoin?</h1>
+<label for="q">Name of a luxury company</label><input id="q" type="text" autocomplete="off" placeholder="Hublot, Kessler, LunaJets">
+<ul id="r" aria-live="polite"></ul>
+<p><small>From <a href="https://bitcoinionaire.com/vetted-index/" target="_blank" rel="noopener">The Vetted Index</a>, which reads each company’s own website. “Not confirmed” means we found no statement. It does not mean the company refuses crypto. No company pays to be listed.</small></p>
+<div id="m"><h2 style="font-weight:500;font-size:21px">Put this on your own site</h2><pre>&lt;iframe src="https://bitcoinionaire.github.io/check.html?embed=1" title="Does it take Bitcoin?" width="100%" height="420" style="border:0"&gt;&lt;/iframe&gt;</pre>
+<p><small>Free, no sign-up, and it collects nothing about your readers. Developers can read <a href="lookup.json">the data file</a> or <a href="openapi.json">its description</a>.</small></p></div>
+</main><script>
+var q=document.getElementById('q'),r=document.getElementById('r'),E=[],S={verified:'Says on its own site that it takes crypto',unverified:'Not confirmed: we found no statement on its site',indirect:'Only through a third party'};
+if(/embed=1/.test(location.search))document.getElementById('m').remove();
+function n(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function li(t){var l=document.createElement('li');if(t)l.textContent=t;return l}
+function go(){var k=n(q.value.trim());r.textContent='';if(k.length<2)return;var f=E.filter(function(e){return n(e.name).indexOf(k)>-1}).slice(0,6);
+if(!f.length){var l=li('We have no entry under that name. That proves nothing either way.');r.appendChild(l);return}
+f.forEach(function(e){var l=li(),a=document.createElement('a'),s=document.createElement('span');a.href=e.entry;a.target='_blank';a.rel='noopener';a.textContent=e.name;s.className='s';s.textContent=S[e.status]+'. Checked '+new Date(e.checked+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})+'.';l.appendChild(a);l.appendChild(s);r.appendChild(l)})}
+fetch('lookup.json').then(function(x){return x.json()}).then(function(d){E=d.entries;var p=new URLSearchParams(location.search).get('company');if(p)q.value=p;go()});q.addEventListener('input',go);
+</script></body></html>

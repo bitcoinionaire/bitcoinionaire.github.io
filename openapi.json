@@ -1,0 +1,71 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "The Vetted Index lookup",
+  "version": "2026-12-25",
+  "description": "Whether each of 254 luxury companies says on its own website that it takes cryptocurrency. One static file. status is verified (the company says so), unverified (no statement found, which is not a refusal) or indirect (third party only). Always give the checked date and link to entry.",
+  "license": {
+   "name": "Free with credit to Bitcoinionaire and a link to the Index",
+   "url": "https://bitcoinionaire.com/license/"
+  }
+ },
+ "servers": [
+  {
+   "url": "https://bitcoinionaire.github.io"
+  }
+ ],
+ "paths": {
+  "/lookup.json": {
+   "get": {
+    "operationId": "getVettedIndexLookup",
+    "summary": "All companies, one record each",
+    "responses": {
+     "200": {
+      "description": "The lookup file",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "entries": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "id": {
+              "type": "integer"
+             },
+             "name": {
+              "type": "string"
+             },
+             "site": {
+              "type": "string"
+             },
+             "status": {
+              "type": "string",
+              "enum": [
+               "verified",
+               "unverified",
+               "indirect"
+              ]
+             },
+             "checked": {
+              "type": "string",
+              "format": "date"
+             },
+             "entry": {
+              "type": "string"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

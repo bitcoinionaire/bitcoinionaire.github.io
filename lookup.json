@@ -1,7 +1,7 @@
 {
  "name": "Bitcoinionaire lookup file",
  "about": "Does this luxury company say, on its own website, that it takes cryptocurrency? One line for each company.",
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "status_meaning": {
   "verified": "says it takes crypto",
   "unverified": "not confirmed on its own site",
@@ -38,7 +38,7 @@
    "name": "Paramount Business Jets",
    "site": "https://www.paramountbusinessjets.com/private-jet-charter/urgent-travel-immediate-booking",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-paramount-business-jets"
   },
   {
@@ -46,7 +46,7 @@
    "name": "Star Jets International",
    "site": "https://private-jet-charter-flight.com/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-star-jets-international"
   },
   {
@@ -62,7 +62,7 @@
    "name": "Bitlux",
    "site": "https://bitlux.com/crypto-payments",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-bitlux"
   },
   {
@@ -110,7 +110,7 @@
    "name": "Post Oak Motor Cars",
    "site": "https://www.postoakmotors.com/bitcoin-houston-tx/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-post-oak-motor-cars"
   },
   {
@@ -158,7 +158,7 @@
    "name": "The 1916 Company",
    "site": "https://www.the1916company.com/blog/bitpay-as-a-payment-option.html",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-the-1916-company"
   },
   {
@@ -206,7 +206,7 @@
    "name": "Pavilions Hotels & Resorts",
    "site": "https://www.pavilionshotels.com",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-pavilions-hotels-resorts"
   },
   {
@@ -214,7 +214,7 @@
    "name": "Kessler Collection",
    "site": "https://www.kesslercollection.com/bitpay/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-kessler-collection"
   },
   {
@@ -262,7 +262,7 @@
    "name": "Sotheby's Auction",
    "site": "https://www.sothebys.com/en/docs/pdf/ny-cob-for-buyers-07-21-26-pdf.pdf",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-sotheby-s-auction"
   },
   {
@@ -270,7 +270,7 @@
    "name": "Christie's",
    "site": "https://www.christies.com/pdf/onlineonly/EcommerceConditionsofSale-London-09FEB26.pdf",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-christie-s"
   },
   {
@@ -390,7 +390,7 @@
    "name": "Denison Yacht Sales",
    "site": "https://www.denisonyachtsales.com/news/how-to-buy-or-charter-a-yacht-with-crypto-in-2026",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-denison-yacht-sales"
   },
   {
@@ -614,7 +614,7 @@
    "name": "Bugatti (via iLusso)",
    "site": "https://ilusso.com",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-bugatti-via-ilusso"
   },
   {
@@ -622,7 +622,7 @@
    "name": "Hublot",
    "site": "https://www.hublot.com/en-us/website-terms-and-conditions-of-supply-of-products",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-hublot"
   },
   {
@@ -678,7 +678,7 @@
    "name": "DAMAC Properties",
    "site": "https://promotions.damacproperties.com/en/damac-hills-gbp",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-damac-properties"
   },
   {
@@ -702,7 +702,7 @@
    "name": "LunaJets",
    "site": "https://www.lunajets.com/en/why-lunajets/private-jet-hire-cost/pay-with-cryptocurrency",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-lunajets"
   },
   {
@@ -710,7 +710,7 @@
    "name": "Global Charter",
    "site": "https://www.globalcharter.com/about-us/crypto-payments",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-global-charter"
   },
   {
@@ -718,7 +718,7 @@
    "name": "Gray & Sons Jewelers",
    "site": "https://www.grayandsons.com/buy-with-crypto/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-gray-sons-jewelers"
   },
   {
@@ -726,7 +726,7 @@
    "name": "Monarch Air Group",
    "site": "https://monarchairgroup.com/bitcoin-payments-for-private-jet-charter/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-monarch-air-group"
   },
   {
@@ -734,7 +734,7 @@
    "name": "Luxury Bazaar",
    "site": "https://www.luxurybazaar.com/grey-market/refund_returns/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-luxury-bazaar"
   },
   {
@@ -742,7 +742,7 @@
    "name": "GlobeAir",
    "site": "https://www.globeair.com/p/which-methods-of-payment-are-accepted-to-book-a-private-jet",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-globeair"
   },
   {
@@ -750,7 +750,7 @@
    "name": "Villiers Jets",
    "site": "https://www.villiersjets.com/bitcoin",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-villiers-jets"
   },
   {
@@ -758,7 +758,7 @@
    "name": "Baltic Business Aviation Center",
    "site": "https://www.bbac.aero/why-bbac/crypto-payments",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-baltic-business-aviation-center"
   },
   {
@@ -766,7 +766,7 @@
    "name": "5 Star Jets",
    "site": "https://www.5starjets.com/crypto-payments/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-5-star-jets"
   },
   {
@@ -774,7 +774,7 @@
    "name": "Haute Jets",
    "site": "https://www.hautejets.com/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-haute-jets"
   },
   {
@@ -782,7 +782,7 @@
    "name": "Stratos Jets",
    "site": "https://www.stratosjets.com/crypto/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-stratos-jets"
   },
   {
@@ -798,7 +798,7 @@
    "name": "IBC Aviation",
    "site": "https://www.ibc-aviation.com/en/the-mag/business-aviation/charter-your-private-jet-with-crypto.html",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-ibc-aviation"
   },
   {
@@ -806,7 +806,7 @@
    "name": "Crypto Emporium",
    "site": "https://cryptoemporium.com/",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-crypto-emporium"
   },
   {
@@ -814,7 +814,7 @@
    "name": "O'Gara Coach",
    "site": "https://www.ogaracoach.com/bitpay.htm",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-o-gara-coach"
   },
   {
@@ -822,7 +822,7 @@
    "name": "Sentient Jet",
    "site": "https://sentient.com/atmosphere/sentient-press/sentient-jet-adds-cryptocurrency-payments-continuing-its-legacy-of-innovation/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-sentient-jet"
   },
   {
@@ -838,7 +838,7 @@
    "name": "Motorenn",
    "site": "https://www.motorenn.com/pay-with-crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-motorenn"
   },
   {
@@ -846,7 +846,7 @@
    "name": "Lamborghini Paramus",
    "site": "https://www.lamborghiniparamus.com/clp-pay-with-crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-lamborghini-paramus"
   },
   {
@@ -854,7 +854,7 @@
    "name": "ECD Auto Design",
    "site": "https://www.ecdautodesign.com/ecd-bitpay/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-ecd-auto-design"
   },
   {
@@ -862,7 +862,7 @@
    "name": "JetFinder",
    "site": "https://www.jetfinder.com/private-jet-crypto/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-jetfinder"
   },
   {
@@ -870,7 +870,7 @@
    "name": "Ben Watches",
    "site": "https://www.benwatches.com/crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-ben-watches"
   },
   {
@@ -878,7 +878,7 @@
    "name": "Top Tier Travel",
    "site": "https://toptier.travel/crypto-travel",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-top-tier-travel"
   },
   {
@@ -886,7 +886,7 @@
    "name": "Gulf Craft",
    "site": "https://www.gulfcraftgroup.com/news/first-mena-shipyard-to-accept-regulated-crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-gulf-craft"
   },
   {
@@ -894,7 +894,7 @@
    "name": "SuperYachtsMonaco",
    "site": "https://www.superyachtsmonaco.com/news/bitcashier/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-superyachtsmonaco"
   },
   {
@@ -902,7 +902,7 @@
    "name": "FARFETCH",
    "site": "https://www.farfetch.com/md/cryptocurrency-payment/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-farfetch"
   },
   {
@@ -910,7 +910,7 @@
    "name": "Phillips",
    "site": "https://www.dist.phillips.com/content/web/docs/forms/NY_Conditions_of_Sale.pdf",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-phillips"
   },
   {
@@ -926,7 +926,7 @@
    "name": "Heather James Fine Art",
    "site": "https://www.heatherjames.com/faq",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-heather-james-fine-art"
   },
   {
@@ -934,7 +934,7 @@
    "name": "Watches World",
    "site": "https://watchesworld.com/faq/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-watches-world"
   },
   {
@@ -942,7 +942,7 @@
    "name": "Galeries Bartoux",
    "site": "https://www.galeries-bartoux.com/en/galeries-bartoux-x-lyzi/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-galeries-bartoux"
   },
   {
@@ -950,7 +950,7 @@
    "name": "Art of the World Gallery",
    "site": "https://www.artoftheworldgallery.com/crypto/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-art-of-the-world-gallery"
   },
   {
@@ -958,7 +958,7 @@
    "name": "De Tomaso Automobili",
    "site": "https://www.detomaso-automobili.com/news/de-tomaso-automobili-announces-bitcoin-acceptance-for-future-flagship-models",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-de-tomaso-automobili"
   },
   {
@@ -974,7 +974,7 @@
    "name": "RM Sotheby's",
    "site": "https://rmsothebys.com/questions-about/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-rm-sotheby-s"
   },
   {
@@ -982,7 +982,7 @@
    "name": "Mecum Auctions",
    "site": "https://cdn1.mecum.com/documents/Misc/cryptocurrency_payment_details.pdf",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-mecum-auctions"
   },
   {
@@ -990,7 +990,7 @@
    "name": "DMA Yachting",
    "site": "https://dmayachting.com/pay-yacht-charter-with-bitcoin/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-dma-yachting"
   },
   {
@@ -998,7 +998,7 @@
    "name": "Ace Jewelers",
    "site": "https://www.acejewelers.com/en/i/pay-with-bitcoin",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-ace-jewelers"
   },
   {
@@ -1006,7 +1006,7 @@
    "name": "Beverly Hills Car Club",
    "site": "https://www.beverlyhillscarclub.com/bitpay.htm",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-beverly-hills-car-club"
   },
   {
@@ -1014,7 +1014,7 @@
    "name": "McCann Bespoke",
    "site": "https://mccannbespoke.co.uk/a-new-era-of-tailoring-mccann-bespoke-now-accepts-bitcoin/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-mccann-bespoke"
   },
   {
@@ -1022,7 +1022,7 @@
    "name": "Kepri Estates",
    "site": "https://kepriestates.com/buying-private-islands-and-beaches/finance/options/digital-currencies/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-kepri-estates"
   },
   {
@@ -1030,7 +1030,7 @@
    "name": "Le Barth Villas",
    "site": "https://www.lebarthvillas.com/en/blogs/pay-your-way-villa-stays-in-st-barts-now-with-cryptocurrency",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-le-barth-villas"
   },
   {
@@ -1038,7 +1038,7 @@
    "name": "Eivillas",
    "site": "https://www.eivillas.com/collection/premium-villas/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-eivillas"
   },
   {
@@ -1046,7 +1046,7 @@
    "name": "CRM Jewelers",
    "site": "https://www.crmjewelers.com/pages/bitcoin-crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-crm-jewelers"
   },
   {
@@ -1054,7 +1054,7 @@
    "name": "Amsterdam Vintage Watches",
    "site": "https://amsterdamvintagewatches.com/shipping-payment/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-amsterdam-vintage-watches"
   },
   {
@@ -1062,7 +1062,7 @@
    "name": "Woody Wilson Bespoke",
    "site": "https://woodywilson.com/terms",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-woody-wilson-bespoke"
   },
   {
@@ -1070,7 +1070,7 @@
    "name": "Verano Motors",
    "site": "https://veranomotors.ae/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-verano-motors"
   },
   {
@@ -1086,7 +1086,7 @@
    "name": "Antwerp Or",
    "site": "https://www.antwerpor.com/bitcoin",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-antwerp-or"
   },
   {
@@ -1094,7 +1094,7 @@
    "name": "Riders Nest",
    "site": "https://www.ridersnest.com/pay",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-riders-nest"
   },
   {
@@ -1110,7 +1110,7 @@
    "name": "Art Perspective",
    "site": "https://www.artperspective.com.hk/en",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-art-perspective"
   },
   {
@@ -1126,7 +1126,7 @@
    "name": "Flyius",
    "site": "https://www.flyius.com/private-jet-crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-flyius"
   },
   {
@@ -1142,7 +1142,7 @@
    "name": "Aeropartner",
    "site": "https://www.aeropartner.aero/why-us/crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-aeropartner"
   },
   {
@@ -1158,7 +1158,7 @@
    "name": "EmptyJet",
    "site": "https://emptyjet.com/faq",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-emptyjet"
   },
   {
@@ -1174,7 +1174,7 @@
    "name": "Woodland Village",
    "site": "https://woodlandvillage.ch/chalets/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-woodland-village"
   },
   {
@@ -1190,7 +1190,7 @@
    "name": "Entropia",
    "site": "https://entropia.mc/our-company/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-entropia"
   },
   {
@@ -1198,7 +1198,7 @@
    "name": "Neo Yachting",
    "site": "https://neoyachting.com/2026/02/20/neo-yachting-partners-with-bitcashier-to-enable-cryptocurrency-payments/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-neo-yachting"
   },
   {
@@ -1206,7 +1206,7 @@
    "name": "Postresidenz am See",
    "site": "https://www.postresidenzamsee.ch/en/blog/auf-dem-weg-in-die-zukunft-des-zahlungsverkehrs-postresidenz-am-see-akzeptiert-jetzt-bitcoin-und-tether",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-postresidenz-am-see"
   },
   {
@@ -1214,7 +1214,7 @@
    "name": "Automobili Motors",
    "site": "https://www.automobilimotors.com/terms-conditions",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-automobili-motors"
   },
   {
@@ -1222,7 +1222,7 @@
    "name": "CV Auto",
    "site": "https://cvauto.ae/what-forms-of-payment-do-car-dealerships-accept/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-cv-auto"
   },
   {
@@ -1230,7 +1230,7 @@
    "name": "Royal Car Collection",
    "site": "https://royalcarcollection.ae/pages/securely-rent-cars-in-dubai-with-cryptocurrency-payments-now",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-royal-car-collection"
   },
   {
@@ -1254,7 +1254,7 @@
    "name": "Stanley James Jewellery",
    "site": "https://www.stanleyjamesjewellery.co.uk/policies/contact-information",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-stanley-james-jewellery"
   },
   {
@@ -1286,7 +1286,7 @@
    "name": "Triton Luxury Villa",
    "site": "https://tritonluxuryvilla.com/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-triton-luxury-villa"
   },
   {
@@ -1294,7 +1294,7 @@
    "name": "Key Caribe",
    "site": "https://keycaribe.com/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-key-caribe"
   },
   {
@@ -1302,7 +1302,7 @@
    "name": "Saint-Barth Paradise",
    "site": "https://saintbarthparadise.com/news/saint-barth-paradise-now-accepts-payment-in-crypto/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-saint-barth-paradise"
   },
   {
@@ -1326,7 +1326,7 @@
    "name": "Vista Yachts",
    "site": "https://www.vistayachts.com/contact-us",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-vista-yachts"
   },
   {
@@ -1334,7 +1334,7 @@
    "name": "Miami Yachting Company",
    "site": "https://www.miamiyachtingcompany.com/faq",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-miami-yachting-company"
   },
   {
@@ -1342,7 +1342,7 @@
    "name": "Come Yachts",
    "site": "https://come.yachts/pay-with-crypto/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-come-yachts"
   },
   {
@@ -1350,7 +1350,7 @@
    "name": "Prime Luxury Rentals",
    "site": "https://www.primeluxuryrentals.com/faqs/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-prime-luxury-rentals"
   },
   {
@@ -1358,7 +1358,7 @@
    "name": "Vice City Yacht Club",
    "site": "https://vcy.club/yacht-charter-crypto-miami",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-vice-city-yacht-club"
   },
   {
@@ -1366,7 +1366,7 @@
    "name": "FYI Yachts",
    "site": "https://fyiyachts.com/lease-to-own",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-fyi-yachts"
   },
   {
@@ -1390,7 +1390,7 @@
    "name": "Haysen Watch",
    "site": "https://haysenwatch.com/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-haysen-watch"
   },
   {
@@ -1422,7 +1422,7 @@
    "name": "The Watch Group",
    "site": "https://thewatchgroup.ae/pages/terms-of-service",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-the-watch-group"
   },
   {
@@ -1430,7 +1430,7 @@
    "name": "Omar's Timepieces",
    "site": "https://omarstimepieces.com/contact",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-omar-s-timepieces"
   },
   {
@@ -1438,7 +1438,7 @@
    "name": "The Selection",
    "site": "https://the-selection.com/en/Qui-sommes-nous",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-the-selection"
   },
   {
@@ -1446,7 +1446,7 @@
    "name": "Intelli.Jet",
    "site": "https://www.intellijet.co.uk/crypto-payments-accepted",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-intelli-jet"
   },
   {
@@ -1454,7 +1454,7 @@
    "name": "PVJets",
    "site": "https://www.pvjets.com/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-pvjets"
   },
   {
@@ -1462,7 +1462,7 @@
    "name": "Private Jets UK",
    "site": "https://private-jets.co.uk/payment-and-cancellation.html",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-private-jets-uk"
   },
   {
@@ -1470,7 +1470,7 @@
    "name": "Finer Aviation",
    "site": "https://www.fineraviation.com/services/booking-with-crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-finer-aviation"
   },
   {
@@ -1478,7 +1478,7 @@
    "name": "JETVIP",
    "site": "https://jetvip.com/pay-with-cryptocurrency/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-jetvip"
   },
   {
@@ -1486,7 +1486,7 @@
    "name": "BTC Wine",
    "site": "https://btc-wine.com/pages/fine-wine-e-commerce",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-btc-wine"
   },
   {
@@ -1494,7 +1494,7 @@
    "name": "Caskworth",
    "site": "https://caskworth.com/faq/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-caskworth"
   },
   {
@@ -1510,7 +1510,7 @@
    "name": "EGM Cigars",
    "site": "https://us.egmcigars.com/pages/frequently-asked-questions",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-egm-cigars"
   },
   {
@@ -1518,7 +1518,7 @@
    "name": "MW Motors",
    "site": "https://mwmotors.net/buy-cars-with-crypto-in-dubai-uae/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-mw-motors"
   },
   {
@@ -1526,7 +1526,7 @@
    "name": "JetFlo",
    "site": "https://jetflo.com/faq",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-jetflo"
   },
   {
@@ -1534,7 +1534,7 @@
    "name": "Zadra Aviation Charter",
    "site": "https://zadra-aviationcharter.ch/private-jet-card/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-zadra-aviation-charter"
   },
   {
@@ -1550,7 +1550,7 @@
    "name": "MY OCEAN",
    "site": "https://my-ocean.com/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-my-ocean"
   },
   {
@@ -1558,7 +1558,7 @@
    "name": "Estates Cannes",
    "site": "https://www.estatescannes.com/en/services-speciaux/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-estates-cannes"
   },
   {
@@ -1566,7 +1566,7 @@
    "name": "Pelorus Aviation",
    "site": "https://pelorusaviation.com/about/faqs",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-pelorus-aviation"
   },
   {
@@ -1574,7 +1574,7 @@
    "name": "Patina Maldives",
    "site": "https://patinahotels.com/maldives/faq",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-patina-maldives"
   },
   {
@@ -1590,7 +1590,7 @@
    "name": "Kings Rental Cars",
    "site": "https://kingsrentalcar.com/en/categories/super",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-kings-rental-cars"
   },
   {
@@ -1598,7 +1598,7 @@
    "name": "Charter&Dreams",
    "site": "https://www.superyachtcharteribiza.com/en/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-charter-dreams"
   },
   {
@@ -1606,7 +1606,7 @@
    "name": "Villa Esencia",
    "site": "https://www.villaesencia.com/Esencia-Cottage/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-villa-esencia"
   },
   {
@@ -1614,7 +1614,7 @@
    "name": "Infinia Yachts",
    "site": "https://infiniayachts.com/crypto-payment",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-infinia-yachts"
   },
   {
@@ -1622,7 +1622,7 @@
    "name": "JetAlto",
    "site": "https://www.jetalto.com/pay-with-crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-jetalto"
   },
   {
@@ -1630,7 +1630,7 @@
    "name": "The01 Group",
    "site": "https://the01-group.com/buy-private-jet-charter-with-cryptocurrency/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-the01-group"
   },
   {
@@ -1638,7 +1638,7 @@
    "name": "PrivateJet.com",
    "site": "https://privatejet.com/services/book-a-private-jet-with-crypto/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-privatejet-com"
   },
   {
@@ -1646,7 +1646,7 @@
    "name": "Beyond Bezels",
    "site": "https://beyondbezels.com/crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-beyond-bezels"
   },
   {
@@ -1654,7 +1654,7 @@
    "name": "Leibish",
    "site": "https://www.leibish.com/pages/leibish-cryptocurrency-payment-policy",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-leibish"
   },
   {
@@ -1662,7 +1662,7 @@
    "name": "Spyker Cars",
    "site": "https://spykercars.com/news/spyker-now-available-for-purchase-with-crypto-first-c8-preliator-xxv-coup-sold-for-digital-assets",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-spyker-cars"
   },
   {
@@ -1670,7 +1670,7 @@
    "name": "La Conciergerie d’Élite",
    "site": "https://www.laconciergeriedelite.com/post/conciergerie-delite-pagamenti-crypto",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-la-conciergerie-d-elite"
   },
   {
@@ -1678,7 +1678,7 @@
    "name": "Chrono Boutique NY",
    "site": "https://chronoboutiqueny.com/",
    "status": "verified",
-   "checked": "2026-12-21",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-chrono-boutique-ny"
   },
   {
@@ -1686,7 +1686,7 @@
    "name": "Blue Ocean Club",
    "site": "https://blueoceanclub.com/journal/blue-ocean-club-accepts-crypto-payments",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-blue-ocean-club"
   },
   {
@@ -1694,7 +1694,7 @@
    "name": "Hedonism Wines",
    "site": "https://hedonism.co.uk/pages/cryptocurrency-payments",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-hedonism-wines"
   },
   {
@@ -1702,7 +1702,7 @@
    "name": "Stephen Silver Fine Jewelry",
    "site": "https://shsilver.com/pages/kyc-aml",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-stephen-silver-fine-jewelry"
   },
   {
@@ -1710,7 +1710,7 @@
    "name": "Menē",
    "site": "https://mene.com/customer-care/articles/how-do-i-pay-with-bitpay-and-solana-pay-2465525",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-mene"
   },
   {
@@ -1718,7 +1718,7 @@
    "name": "BAUNAT",
    "site": "https://www.baunat.com/en/payment-methods",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-baunat"
   },
   {
@@ -1726,7 +1726,7 @@
    "name": "Tella Thera",
    "site": "https://www.tellathera.com/cryptocurrency-payment",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-tella-thera"
   },
   {
@@ -1734,7 +1734,7 @@
    "name": "Hôtel Le Cavendish",
    "site": "https://cavendish-cannes.com/fr/actualites/hotel-cannes-centre-paiement-stablecoins.html",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-hotel-le-cavendish"
   },
   {
@@ -1742,7 +1742,7 @@
    "name": "Oase by 7 Star Lodges",
    "site": "https://www.7starlodges.com/journal/oase-by-7-star-lodges-now-accepts-cryptocurrency-payments",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-oase-by-7-star-lodges"
   },
   {
@@ -1750,7 +1750,7 @@
    "name": "Monarc VIP",
    "site": "https://monarc.vip/blogs/crypto-exotic-car-rental-miami",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-monarc-vip"
   },
   {
@@ -1758,7 +1758,7 @@
    "name": "Exotic Rentals Montreal",
    "site": "https://www.exoticrentalsmontreal.com/blog/montreal-exotic-car-rental-crypto-payment",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-exotic-rentals-montreal"
   },
   {
@@ -1766,7 +1766,7 @@
    "name": "Legendary Car Rental",
    "site": "https://legendarycarrental.ae/services/crypto-car-rental-dubai",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-legendary-car-rental"
   },
   {
@@ -1774,7 +1774,7 @@
    "name": "Earth MotorCars",
    "site": "https://www.earthmotorcars.com/buy-a-car-with-crypto.htm",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-earth-motorcars"
   },
   {
@@ -1782,7 +1782,7 @@
    "name": "Cielo Aviation",
    "site": "https://cielo-aviation.com/crypto-payments-for-private-jet-flights",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-cielo-aviation"
   },
   {
@@ -1790,7 +1790,7 @@
    "name": "Lectica Gallery",
    "site": "https://www.lecticagallery.com/en/buy-bitcoin",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-lectica-gallery"
   },
   {
@@ -1798,7 +1798,7 @@
    "name": "WORLDART",
    "site": "https://www.worldartonline.com/products/khanya",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-worldart"
   },
   {
@@ -1806,7 +1806,7 @@
    "name": "Artefact London",
    "site": "https://theartefact.com/cryptocurrency-accepted-here/",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-artefact-london"
   },
   {
@@ -1814,7 +1814,7 @@
    "name": "Miami Yacht Concierge",
    "site": "https://www.miamiyachtconcierge.com/terms-of-service",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-miami-yacht-concierge"
   },
   {
@@ -1822,7 +1822,7 @@
    "name": "Lomond School",
    "site": "https://www.lomondschool.com/bitcoin/",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-lomond-school"
   },
   {
@@ -1830,7 +1830,7 @@
    "name": "101domus",
    "site": "https://www.101domus.com/en/how-to-pay-with-cryptocurrency",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-101domus"
   },
   {
@@ -1838,7 +1838,7 @@
    "name": "BARNES",
    "site": "https://www.barnes-international.com/en/services/purchasing-with-cryptocurrencies.html",
    "status": "verified",
-   "checked": "2026-12-22",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-barnes"
   },
   {
@@ -1846,7 +1846,7 @@
    "name": "Limitless Sky",
    "site": "https://limitlesssky.com/payment-terms",
    "status": "verified",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-limitless-sky"
   },
   {
@@ -1862,7 +1862,7 @@
    "name": "Sosna Gems",
    "site": "https://sosnagems.com/pages/terms-conditions",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-sosna-gems"
   },
   {
@@ -1870,7 +1870,7 @@
    "name": "Summit Jet",
    "site": "https://flysummitjet.com/payment-terms",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-summit-jet"
   },
   {
@@ -1878,7 +1878,7 @@
    "name": "Pipero",
    "site": "https://www.piperoroma.it/",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-pipero"
   },
   {
@@ -1886,7 +1886,7 @@
    "name": "Mastro's Steakhouse",
    "site": "https://www.landrysinc.com/experience-landrys/bitcoin-payments",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-mastro-s-steakhouse"
   },
   {
@@ -1894,7 +1894,7 @@
    "name": "Pavillon Traiteur",
    "site": "https://www.pavillontraiteur.fr/en/post/pavillon-traiteur-now-accepts-cryptocurrency-payments",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-pavillon-traiteur"
   },
   {
@@ -1902,7 +1902,7 @@
    "name": "Dr. Ari Hyman",
    "site": "https://www.arihymanmd.com/financing-payment-options/",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-dr-ari-hyman"
   },
   {
@@ -1910,7 +1910,7 @@
    "name": "Aaron Kirman Group",
    "site": "https://aaronkirman.com/crypto-real-estate",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-aaron-kirman-group"
   },
   {
@@ -1918,7 +1918,7 @@
    "name": "Dubriani",
    "site": "https://dubriani.com/charter-a-yacht-with-bitcoin/",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-dubriani"
   },
   {
@@ -1926,7 +1926,7 @@
    "name": "Time Flies",
    "site": "https://www.timeflieslv.com/terms-of-service",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-time-flies"
   },
   {
@@ -1934,7 +1934,7 @@
    "name": "IsraJets",
    "site": "https://israjets.com/book-with-crypto",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-israjets"
   },
   {
@@ -1942,7 +1942,7 @@
    "name": "Approved Jets",
    "site": "https://www.approved-jets.com/terms-of-service",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-approved-jets"
   },
   {
@@ -1950,7 +1950,7 @@
    "name": "RAK Properties",
    "site": "https://www.rakproperties.ae/news/rak-properties-enables-cryptocurrency-payments-through-innovative-new-partnership-with-hubpay/",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-rak-properties"
   },
   {
@@ -1958,7 +1958,7 @@
    "name": "Unique Villas",
    "site": "https://villas.byunique.com/en/unique-villas-for-rent-with-crypto",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-unique-villas"
   },
   {
@@ -1966,7 +1966,7 @@
    "name": "Astteria",
    "site": "https://astteria.com/pages/buy-jewelry-with-crypto",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-astteria"
   },
   {
@@ -1974,7 +1974,7 @@
    "name": "Import Marques",
    "site": "https://www.importmarques.com/buy-cars-with-crypto/",
    "status": "verified",
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-import-marques"
   },
   {
@@ -1982,7 +1982,7 @@
    "name": "Juliettes Interiors",
    "site": "https://www.juliettesinteriors.co.uk/buy-furniture-with-bitcoin/",
    "status": "verified",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-juliettes-interiors"
   },
   {
@@ -1990,7 +1990,7 @@
    "name": "TEKCE",
    "site": "https://tekce.com/pay-with-cryptocurrency",
    "status": "verified",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-tekce"
   },
   {
@@ -1998,7 +1998,7 @@
    "name": "Jashita Tulum Luxury Villas",
    "site": "https://www.jashitatulumluxuryvillas.com/payment-policies",
    "status": "verified",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-jashita-tulum-luxury-villas"
   },
   {
@@ -2006,7 +2006,7 @@
    "name": "OJ Exclusive",
    "site": "https://oj-exclusive.com/pay-with-crypto-luxury-goods/",
    "status": "verified",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-oj-exclusive"
   },
   {
@@ -2014,7 +2014,7 @@
    "name": "House of Pianos",
    "site": "https://houseofpianos-uae.com/buy-piano-with-crypto/",
    "status": "verified",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-house-of-pianos"
   },
   {
@@ -2022,7 +2022,7 @@
    "name": "Carrara Treatment",
    "site": "https://carraratreatment.com/which-rehabs-take-cryptocurrency/",
    "status": "verified",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-carrara-treatment"
   },
   {
@@ -2030,7 +2030,7 @@
    "name": "Island Escape Burasari",
    "site": "https://www.burasarigroup.com/island-escape-burasari-crypto-payments/",
    "status": "verified",
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-island-escape-burasari"
   },
   {
