@@ -7,11 +7,13 @@ Read it as a page: https://bitcoinionaire.github.io/
 | File | What it holds | Terms of use |
 |---|---|---|
 | `crypto-payment-terms-2026-12-v6.csv` | 69 companies: fee, what a refund is paid in, how long the price is held, limits, identity checks | CC BY 4.0 |
-| `lookup.csv`, `lookup.json` | 254 companies: name, website, status, date checked, link to the entry | Free to use with credit and a link to the Index |
+| `lookup.csv`, `lookup.json` | 254 companies: name, website, status, date checked, link to the entry | Free to use with credit and a link to the Index. Not for resale |
 
 **Reading the status.** `verified`: the company says on its own site that it takes crypto. `unverified`: we found no current statement there, which is not a refusal. `indirect`: only through a third party.
 
 **An empty field means we found no published statement.** It does not mean that there is no fee or no refund. Terms change, so follow the link before you rely on a row.
+
+**Licence.** The payment-terms table up to version 6 is under CC BY 4.0 and stays that way. Later versions may be quoted and charted with credit, but not resold or repackaged as a data product. Full terms: https://bitcoinionaire.com/license/
 
 **Credit:** Bitcoinionaire, The Vetted Index, https://bitcoinionaire.com/vetted-index/, with the date.
 
