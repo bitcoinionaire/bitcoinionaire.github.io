@@ -23,10 +23,12 @@ Sotheby's,New York,All,conditions of sale,2026-07-21,marked lots,Those its payme
 Sotheby's,questions page,All,website questions page,undated,marked lots,"Bitcoin, Ether or USDC","Accounts at Coinbase, Coinbase Custody Trust, Fidelity Digital Assets, Gemini or Paxos; no hardware wallet",See page,See page,See page,https://www.sothebys.com/en/buy-sell/cryptocurrency-faq,2026-12-29
 Phillips,all salerooms,All,additional conditions for cryptocurrency,2025-09-01,marked lots,Bitcoin or Ether,"Accounts at Coinbase, Coinbase Custody Trust, Fidelity Digital Assets, Gemini or Paxos; no hardware wallet","The whole price, in one coin",When you open the payment page,Typically 48 hours after the payment link,https://www.dist.phillips.com/content/web/docs/forms/UK_CoS_CryptoCurrency.pdf,2026-12-29
 RM Sotheby's,,Collector cars,bidding conditions and questions page,undated,if arranged 10 days before the sale,None named,Through BitPay,The whole price; 1% is added,When BitPay makes the invoice,See document,https://rmsothebys.com/bidding-conditions/?salecode=LF26,2026-12-29
-Julien's Auctions,United States,All,terms and conditions,undated,yes,"Bitcoin, Bitcoin Cash, Ether, Litecoin, Dogecoin, USDC or DAI",Not stated for ordinary lots,The whole price; 2% is added,Not stated for ordinary lots,See document,https://www.juliensauctions.com/en/legal/terms-and-conditions,2026-12-29
-Stack's Bowers,,Coins and banknotes,payment page,undated,if arranged before you bid,Bitcoin,Through BitPay,The whole price; 2% is added,Not stated,See document,https://stacksbowers.com/cryptocurrency/pay-with-bitpay/,2026-12-29
-Heritage Auctions,,All,help page,undated,yes,Bitcoin or Ether,Not stated,The invoice,Not stated,See document,https://www.ha.com/c/contact-us.zx,2026-12-29
+Julien's Auctions,United States,All,terms and conditions,2026-12-05,yes,"Bitcoin, Bitcoin Cash, Ether, Litecoin, Dogecoin, USDC or DAI",Not stated for ordinary lots,The whole price; 2% is added,Not stated for ordinary lots,Ask by email once you have the invoice,https://www.juliensauctions.com/en/legal/terms-and-conditions,2026-12-29
+Stack's Bowers,,Coins and banknotes,payment page,undated,if arranged before you bid,Bitcoin,Through BitPay,The whole price; 2% is added (an older page says 1%),Not stated,See document,https://stacksbowers.com/cryptocurrency/pay-with-bitpay/,2026-12-29
+Heritage Auctions,,All,help page,undated,"invoices over $5,000",Bitcoin or Ether,Through BitPay,The invoice; 2% plus 25 cents is added,When BitPay sends the bill,See document,https://www.ha.com/c/contact-us.zx,2026-12-29
 Lempertz,Cologne,All,conditions of sale,undated,yes,None named,Not stated,Not stated,Not stated,See document,https://www.lempertz.com/en/conditions-of-sale.html,2026-12-29
+Mecum Auctions,United States,Collector cars,crypto payment sheet,2025-03-04,yes,"Bitcoin, Ether, Bitcoin Cash, Wrapped Bitcoin, Dogecoin, USDC and four other dollar coins",Through BitPay,Deposit and price; 2% is added,When you pay,See document,https://cdn1.mecum.com/documents/Misc/cryptocurrency_payment_details.pdf,2026-12-29
+Spink,London,"Coins, stamps and medals",terms for buyers,2026-02,NFT lots only,None named,Not stated,"Lots that contain an NFT, if announced before the sale",Not stated,See document,https://storage.spink.com/source/terms-and-conditions/T_and_C_UK_Buyers.pdf,2026-12-29
 Freeman's Hindman,,All,conditions or payment page,undated,no mention,,,,,,https://d1oc7rwabkmy5g.cloudfront.net/website-public/conditions-of-sale.pdf,2026-12-29
 Grisebach,,All,conditions or payment page,undated,no mention,,,,,,https://www.grisebach.com/en/buy/conditions-of-sale,2026-12-29
 Dorotheum,,All,conditions or payment page,undated,no mention,,,,,,https://www.dorotheum.com/fileadmin/user_upload/Download/Agb/AGB_Versteigerung_englisch.pdf,2026-12-29
@@ -38,3 +40,9 @@ Bruun Rasmussen,,All,conditions or payment page,undated,no mention,,,,,,https://
 Ketterer Kunst,,All,conditions or payment page,undated,no mention,,,,,,http://kettererkunst.com/buy/invoice-payment.php,2026-12-29
 Osenat,,All,conditions or payment page,undated,no mention,,,,,,https://www.osenat.com/en/sale/107266,2026-12-29
 Potter & Potter,,All,conditions or payment page,undated,no mention,,,,,,https://www.potterauctions.com/pdf/FAQs_REV.pdf,2026-12-29
+Bonhams,,All,"conditions of sale (16 documents: United Kingdom, United States, France, Switzerland, Hong Kong, Belgium, Ireland)",2026,no mention,,,,,,https://www.bonhams.com/legals/,2026-12-29
+Acker,,Wine,conditions of sale,2026-12-14,no mention,,,,,,https://www.ackerwines.com/terms-conditions/,2026-12-29
+Zachys,,Wine,conditions of sale,2025-06-18,no mention,,,,,,https://auction.zachys.com/conditions-of-sale/,2026-12-29
+Gooding Christie's,United States,Collector cars,conditions of sale,undated,no mention,,,,,,https://www.goodingco.com/terms,2026-12-29
+Bring a Trailer,,Collector cars,terms of use,2026-07-22,no mention,,,,,,https://bringatrailer.com/terms-of-use/,2026-12-29
+GreatCollections,,Coins,terms,undated,no mention,,,,,,https://www.greatcollections.com/main-terms,2026-12-29
