@@ -6,7 +6,7 @@ Read it as a page: https://bitcoinionaire.github.io/
 
 **New, 29 December 2026:** [Which auction houses take Bitcoin, sale by sale](https://bitcoinionaire.github.io/auctions.html). 19 houses read, eight take crypto.
 
-[Does It Take Bitcoin? 120 luxury names, answered](https://bitcoinionaire.com/does-it-take-bitcoin/). 27 say yes, 20 in part, 4 no, and 69 do not mention it.
+[Does It Take Bitcoin? 120 luxury names, answered](https://bitcoinionaire.com/does-it-take-bitcoin/). 26 say yes, 21 in part, 4 no, and 69 do not mention it.
 
 **A change since version 6 of the payment terms:** on 29 December 2026 Limitless Sky rewrote its refund rule. It returns the same number of coins only for USDC and USDT; for Bitcoin and Ether it returns the value on the day.
 
