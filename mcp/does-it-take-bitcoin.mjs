@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Does it take Bitcoin? A small MCP server over stdio. No dependencies. Node 18 or later.
-// Data: https://bitcoinionaire.github.io/api.html
+// Data: https://data.bitcoinionaire.com/api.html
 import { createInterface } from "node:readline";
-const BASE = "https://bitcoinionaire.github.io/api/v1/";
+const BASE = "https://data.bitcoinionaire.com/api/v1/";
 const cache = new Map();
 async function get(file) {
   const hit = cache.get(file);

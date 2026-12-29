@@ -1,6 +1,6 @@
 # Does it take Bitcoin? An MCP server
 
-A small server that lets an AI assistant look up whether a luxury company says, on its own website, that it takes crypto. One file, no dependencies, no key. It reads the [free API](https://bitcoinionaire.github.io/api.html) and sends nothing about you to us.
+A small server that lets an AI assistant look up whether a luxury company says, on its own website, that it takes crypto. One file, no dependencies, no key. It reads the [free API](https://data.bitcoinionaire.com/api.html) and sends nothing about you to us.
 
 **Tools**
 
