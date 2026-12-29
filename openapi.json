@@ -1,9 +1,9 @@
 {
  "openapi": "3.1.0",
  "info": {
-  "title": "The Vetted Index lookup",
-  "version": "2026-12-25",
-  "description": "Whether each of 254 luxury companies says on its own website that it takes cryptocurrency. One static file. status is verified (the company says so), unverified (no statement found, which is not a refusal) or indirect (third party only). Always give the checked date and link to entry.",
+  "title": "Does it take Bitcoin? The Bitcoinionaire API",
+  "version": "2026-12-29",
+  "description": "Static JSON, no key. Whether luxury companies say on their own websites that they take cryptocurrency, the terms that sellers publish, and house prices in Bitcoin. unverified means that no statement was found, which is not a refusal. Always show the date and link to the entry. /lookup.json is the older address and stays.",
   "license": {
    "name": "Free with credit to Bitcoinionaire and a link to the Index",
    "url": "https://bitcoinionaire.com/license/"
@@ -54,6 +54,278 @@
               "format": "date"
              },
              "entry": {
+              "type": "string"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/companies.json": {
+   "get": {
+    "operationId": "getCompanies",
+    "summary": "All companies in the Vetted Index",
+    "responses": {
+     "200": {
+      "description": "JSON file",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "credit": {
+           "type": "string"
+          },
+          "terms": {
+           "type": "string"
+          },
+          "as_of": {
+           "type": "string",
+           "format": "date"
+          },
+          "count": {
+           "type": "integer"
+          },
+          "companies": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "id": {
+              "type": "integer"
+             },
+             "name": {
+              "type": "string"
+             },
+             "site": {
+              "type": "string"
+             },
+             "trade": {
+              "type": "string"
+             },
+             "status": {
+              "type": "string",
+              "enum": [
+               "verified",
+               "unverified",
+               "indirect"
+              ]
+             },
+             "checked": {
+              "type": "string",
+              "format": "date"
+             },
+             "entry": {
+              "type": "string"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/brands.json": {
+   "get": {
+    "operationId": "getBrands",
+    "summary": "Famous names, A to Z",
+    "responses": {
+     "200": {
+      "description": "JSON file",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "credit": {
+           "type": "string"
+          },
+          "terms": {
+           "type": "string"
+          },
+          "as_of": {
+           "type": "string",
+           "format": "date"
+          },
+          "count": {
+           "type": "integer"
+          },
+          "brands": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "brand": {
+              "type": "string"
+             },
+             "trade": {
+              "type": "string"
+             },
+             "takes_crypto": {
+              "type": "string",
+              "enum": [
+               "yes",
+               "in part",
+               "no",
+               "no mention"
+              ]
+             },
+             "source": {
+              "type": "string"
+             },
+             "last_verified": {
+              "type": "string"
+             },
+             "answer": {
+              "type": "string"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/terms.json": {
+   "get": {
+    "operationId": "getTerms",
+    "summary": "Published payment terms, version 6 (CC BY 4.0)",
+    "responses": {
+     "200": {
+      "description": "JSON file",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "credit": {
+           "type": "string"
+          },
+          "terms": {
+           "type": "string"
+          },
+          "as_of": {
+           "type": "string",
+           "format": "date"
+          },
+          "count": {
+           "type": "integer"
+          },
+          "merchants": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "merchant": {
+              "type": "string"
+             },
+             "register_id": {
+              "type": "string"
+             },
+             "register_status": {
+              "type": "string"
+             },
+             "category": {
+              "type": "string"
+             },
+             "crypto_fee_pct": {
+              "type": "string"
+             },
+             "fee_note": {
+              "type": "string"
+             },
+             "refund_paid_in": {
+              "type": "string"
+             },
+             "refund_note": {
+              "type": "string"
+             },
+             "price_held_minutes": {
+              "type": "string"
+             },
+             "limit": {
+              "type": "string"
+             },
+             "id_check": {
+              "type": "string"
+             },
+             "source_url": {
+              "type": "string"
+             },
+             "read_on": {
+              "type": "string"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/v1/house-price-in-bitcoin.json": {
+   "get": {
+    "operationId": "getHousePriceInBitcoin",
+    "summary": "Median new American house in Bitcoin (CC BY 4.0)",
+    "responses": {
+     "200": {
+      "description": "JSON file",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "credit": {
+           "type": "string"
+          },
+          "terms": {
+           "type": "string"
+          },
+          "as_of": {
+           "type": "string",
+           "format": "date"
+          },
+          "count": {
+           "type": "integer"
+          },
+          "rows": {
+           "type": "array",
+           "items": {
+            "type": "object",
+            "properties": {
+             "date": {
+              "type": "string"
+             },
+             "median_new_house_usd": {
+              "type": "string"
+             },
+             "bitcoin_usd": {
+              "type": "string"
+             },
+             "bitcoin_per_house": {
+              "type": "string"
+             },
+             "house_price_month": {
+              "type": "string"
+             },
+             "bitcoin_price_source": {
               "type": "string"
              }
             }

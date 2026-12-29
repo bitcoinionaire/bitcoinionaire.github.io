@@ -4,9 +4,14 @@
 
 Read it as a page: https://bitcoinionaire.github.io/
 
-**New, 29 December 2026:** [Which auction houses take Bitcoin, sale by sale](https://bitcoinionaire.github.io/auctions.html). 27 houses read, nine take crypto.
+**New, 29 December 2026**
 
-**Tables by trade:** [brands A to Z](https://bitcoinionaire.github.io/brands.html) · [car dealers](https://bitcoinionaire.github.io/cars.html) · [private jets](https://bitcoinionaire.github.io/jets.html) · [yachts](https://bitcoinionaire.github.io/yachts.html) · [watches](https://bitcoinionaire.github.io/watches.html) · [auction houses](https://bitcoinionaire.github.io/auctions.html) · [refund calculator](https://bitcoinionaire.github.io/refund.html)
+- **[A free API](https://bitcoinionaire.github.io/api.html)**, no key: `api/v1/companies.json`, `brands.json`, `terms.json` and `house-price-in-bitcoin.json`. [OpenAPI description](https://bitcoinionaire.github.io/openapi.json). [MCP server](mcp/) for AI assistants
+- **[By coin](https://bitcoinionaire.github.io/coins.html):** [USDT](https://bitcoinionaire.github.io/usdt.html) · [USDC](https://bitcoinionaire.github.io/usdc.html) · [Ethereum](https://bitcoinionaire.github.io/ethereum.html) · [XRP](https://bitcoinionaire.github.io/xrp.html) · [Solana](https://bitcoinionaire.github.io/solana.html) · [Dogecoin](https://bitcoinionaire.github.io/dogecoin.html) · [Litecoin](https://bitcoinionaire.github.io/litecoin.html)
+- **[How many Bitcoin does a house cost?](https://bitcoinionaire.github.io/house-price.html)** 2015 to 2026, with a chart. `house-price-in-bitcoin.csv`, CC BY 4.0
+- [Which auction houses take Bitcoin, sale by sale](https://bitcoinionaire.github.io/auctions.html). 27 houses read, nine take crypto.
+
+**Tables by trade:** [brands A to Z](https://bitcoinionaire.github.io/brands.html) · [car dealers](https://bitcoinionaire.github.io/cars.html) · [private jets](https://bitcoinionaire.github.io/jets.html) · [yachts](https://bitcoinionaire.github.io/yachts.html) · [watches](https://bitcoinionaire.github.io/watches.html) · [hotels and villas](https://bitcoinionaire.github.io/hotels.html) · [jewelry](https://bitcoinionaire.github.io/jewelry.html) · [auction houses](https://bitcoinionaire.github.io/auctions.html) · [refund calculator](https://bitcoinionaire.github.io/refund.html)
 
 [Does It Take Bitcoin? 120 luxury names, answered](https://bitcoinionaire.com/does-it-take-bitcoin/). 26 say yes, 21 in part, 4 no, and 69 do not mention it.
 
