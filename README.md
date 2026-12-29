@@ -2,16 +2,16 @@
 
 **Which luxury companies take crypto, and on what terms.** Read on each company's own website, with the date and a link for every row.
 
-Read it as a page: https://bitcoinionaire.github.io/
+Read it as a page: https://data.bitcoinionaire.com/
 
 **New, 29 December 2026**
 
-- **[A free API](https://bitcoinionaire.github.io/api.html)**, no key: `api/v1/companies.json`, `brands.json`, `terms.json` and `house-price-in-bitcoin.json`. [OpenAPI description](https://bitcoinionaire.github.io/openapi.json). [MCP server](mcp/) for AI assistants
-- **[By coin](https://bitcoinionaire.github.io/coins.html):** [USDT](https://bitcoinionaire.github.io/usdt.html) · [USDC](https://bitcoinionaire.github.io/usdc.html) · [Ethereum](https://bitcoinionaire.github.io/ethereum.html) · [XRP](https://bitcoinionaire.github.io/xrp.html) · [Solana](https://bitcoinionaire.github.io/solana.html) · [Dogecoin](https://bitcoinionaire.github.io/dogecoin.html) · [Litecoin](https://bitcoinionaire.github.io/litecoin.html)
-- **[How many Bitcoin does a house cost?](https://bitcoinionaire.github.io/house-price.html)** 2015 to 2026, with a chart. `house-price-in-bitcoin.csv`, CC BY 4.0
-- [Which auction houses take Bitcoin, sale by sale](https://bitcoinionaire.github.io/auctions.html). 27 houses read, nine take crypto.
+- **[A free API](https://data.bitcoinionaire.com/api.html)**, no key: `api/v1/companies.json`, `brands.json`, `terms.json` and `house-price-in-bitcoin.json`. [OpenAPI description](https://data.bitcoinionaire.com/openapi.json). [MCP server](mcp/) for AI assistants
+- **[By coin](https://data.bitcoinionaire.com/coins.html):** [USDT](https://data.bitcoinionaire.com/usdt.html) · [USDC](https://data.bitcoinionaire.com/usdc.html) · [Ethereum](https://data.bitcoinionaire.com/ethereum.html) · [XRP](https://data.bitcoinionaire.com/xrp.html) · [Solana](https://data.bitcoinionaire.com/solana.html) · [Dogecoin](https://data.bitcoinionaire.com/dogecoin.html) · [Litecoin](https://data.bitcoinionaire.com/litecoin.html)
+- **[How many Bitcoin does a house cost?](https://data.bitcoinionaire.com/house-price.html)** 2015 to 2026, with a chart. `house-price-in-bitcoin.csv`, CC BY 4.0
+- [Which auction houses take Bitcoin, sale by sale](https://data.bitcoinionaire.com/auctions.html). 27 houses read, nine take crypto.
 
-**Tables by trade:** [brands A to Z](https://bitcoinionaire.github.io/brands.html) · [car dealers](https://bitcoinionaire.github.io/cars.html) · [private jets](https://bitcoinionaire.github.io/jets.html) · [yachts](https://bitcoinionaire.github.io/yachts.html) · [watches](https://bitcoinionaire.github.io/watches.html) · [hotels and villas](https://bitcoinionaire.github.io/hotels.html) · [jewelry](https://bitcoinionaire.github.io/jewelry.html) · [auction houses](https://bitcoinionaire.github.io/auctions.html) · [refund calculator](https://bitcoinionaire.github.io/refund.html)
+**Tables by trade:** [brands A to Z](https://data.bitcoinionaire.com/brands.html) · [car dealers](https://data.bitcoinionaire.com/cars.html) · [private jets](https://data.bitcoinionaire.com/jets.html) · [yachts](https://data.bitcoinionaire.com/yachts.html) · [watches](https://data.bitcoinionaire.com/watches.html) · [hotels and villas](https://data.bitcoinionaire.com/hotels.html) · [jewelry](https://data.bitcoinionaire.com/jewelry.html) · [auction houses](https://data.bitcoinionaire.com/auctions.html) · [refund calculator](https://data.bitcoinionaire.com/refund.html)
 
 [Does It Take Bitcoin? 120 luxury names, answered](https://bitcoinionaire.com/does-it-take-bitcoin/). 26 say yes, 21 in part, 4 no, and 69 do not mention it.
 
