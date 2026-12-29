@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Is a Bitcoin Refund Worth? A Calculator</title>
+<meta name="description" content="You paid in Bitcoin and cancelled. See what the same number of coins, the value on the day and ordinary currency would each give you back.">
+<link rel="canonical" href="https://bitcoinionaire.github.io/refund.html">
+<style>body{font:17px/1.6 Georgia,serif;color:#1a1a1a;background:#f6f1e7;margin:0}main{max-width:620px;margin:0 auto;padding:28px 20px}h1{font-weight:500;font-size:28px;line-height:1.2;margin:0 0 14px}a{color:#7a1f2b}label{display:block;font-size:15px;margin-bottom:6px}input{width:100%;box-sizing:border-box;font:inherit;padding:12px;border:1px solid #b9ad95;background:#fff;color:#1a1a1a}input:focus-visible{outline:2px solid #7a1f2b;outline-offset:2px}ul{list-style:none;padding:0;margin:18px 0}li{border-top:1px solid #d9d0be;padding:12px 0}.s{display:block;font-size:15px;color:#4d473e}small{color:#5d574e}pre{white-space:pre-wrap;background:#fff;border:1px solid #d9d0be;padding:12px;font-size:13px}</style></head>
+<body><main><h1>You paid in Bitcoin and cancelled. What is the refund worth?</h1>
+<p>Sellers use different rules. Fill in three numbers, in any currency, and compare them.</p>
+<style>.bci-rf{border:1px solid #d9d0be;padding:18px 20px;margin:0 0 18px;background:#fbf8f1}.bci-rf label{display:block;font-size:16px;margin:0 0 12px}.bci-rf input{display:block;width:100%;max-width:none;box-sizing:border-box;margin-top:4px;padding:10px 12px;font:inherit;border:1px solid #B9AE93;background:#fff;color:#1A1A1A;border-radius:2px}.bci-rf input:focus{outline:2px solid #7A1F2B;outline-offset:1px}.bci-rf dl{margin:16px 0 0;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:0}.bci-rf dt,.bci-rf dd{margin:0;padding:9px 0;border-top:1px solid #E2D9C8}.bci-rf dd{text-align:right;font-weight:600}.bci-rf .bci-rf-out{margin:14px 0 0;font-weight:600;color:#7A1F2B}</style><div class="bci-rf" role="group" aria-label="Refund calculator">
+<div><label>What you paid, in your own currency <input id="bci-rf-p" type="number" inputmode="decimal" min="0" step="any" value="60000"></label></div>
+<div><label>Price of one Bitcoin on the day you paid <input id="bci-rf-a" type="number" inputmode="decimal" min="0" step="any" value="56015.68"></label></div>
+<div><label>Price of one Bitcoin on the day of the refund <input id="bci-rf-b" type="number" inputmode="decimal" min="0" step="any" value="44821.19"></label></div>
+<dl>
+<dt>Coins you sent</dt><dd id="bci-rf-1">1.0711 BTC</dd>
+<dt>“The same number of coins” is worth</dt><dd id="bci-rf-2">48,009</dd>
+<dt>“The value on the day” is worth</dt><dd id="bci-rf-3">60,000 (1.3387 BTC)</dd>
+<dt>“Ordinary currency only” is worth</dt><dd id="bci-rf-4">60,000</dd>
+</dl>
+<div class="bci-rf-out" id="bci-rf-5" aria-live="polite">The same coins would leave you 11,991 worse off than the value.</div>
+</div>
+<script>(function(){var g=function(i){return document.getElementById("bci-rf-"+i)};var f=function(n){return Math.round(n).toLocaleString("en-US")};var c=function(n){return n.toLocaleString("en-US",{minimumFractionDigits:4,maximumFractionDigits:4})+" BTC"};function run(){var p=parseFloat(g("p").value),a=parseFloat(g("a").value),b=parseFloat(g("b").value);var ok=[p,a,b].every(function(x){return x>0});if(!ok){[1,2,3,4].forEach(function(i){g(i).textContent="\u2013"});g(5).textContent="Fill in all three boxes.";return}var q=p/a,s=q*b,d=Math.round(s)-Math.round(p);g(1).textContent=c(q);g(2).textContent=f(s);g(3).textContent=f(p)+" ("+c(p/b)+")";g(4).textContent=f(p);g(5).textContent=d===0?"Both rules give you the same.":"The same coins would leave you "+f(Math.abs(d))+(d<0?" worse off than the value.":" better off than the value.")}["p","a","b"].forEach(function(i){g(i).addEventListener("input",run)});run()})();</script>
+<p><small>Fees are left out. The example is a €60,000 deposit paid on 17 June 2026 and refunded on 22 December. <a href="https://bitcoinionaire.com/crypto-refunds-who-gives-your-bitcoin-back/" target="_blank" rel="noopener">Which luxury companies use which rule</a>, by Bitcoinionaire.</small></p>
+<div id="m"><h2 style="font-weight:500;font-size:21px">Put this on your own site</h2><pre>&lt;iframe src="https://bitcoinionaire.github.io/refund.html?embed=1" title="Bitcoin refund calculator" width="100%" height="980" style="border:0"&gt;&lt;/iframe&gt;</pre>
+<p><small>Free, no sign-up, and it collects nothing. <a href="check.html">There is a second box</a>, which tells your readers whether a company takes Bitcoin.</small></p></div>
+</main><script>if(/embed=1/.test(location.search))document.getElementById("m").style.display="none"</script></body></html>
