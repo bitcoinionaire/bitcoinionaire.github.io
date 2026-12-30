@@ -19,7 +19,7 @@ Read it as a page: https://data.bitcoinionaire.com/
 
 [Does It Take Bitcoin? 130 luxury names, answered](https://bitcoinionaire.com/does-it-take-bitcoin/). 28 say yes, 22 in part, 5 no, and 75 do not mention it.
 
-**A change since version 6 of the payment terms:** on 29 December 2026 Limitless Sky rewrote its refund rule. It returns the same number of coins only for USDC and USDT; for Bitcoin and Ether it returns the value on the day.
+**A change since version 6 of the payment terms:** on 29 December 2026 Limitless Sky rewrote its refund rule. It returns the same number of coins only for USDC and USDT; for Bitcoin and Ether it returns the value on the day. On 30 December 2026 Villiers Jets told us that its page had been wrong, and corrected it: it refunds a deposit in Bitcoin at the rate on the day of the refund, not the original number of coins.
 
 | File | What it holds | Terms of use |
 |---|---|---|
