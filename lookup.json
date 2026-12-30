@@ -948,8 +948,8 @@
   },
   {
    "id": 145,
-   "name": "Art of the World Gallery",
-   "site": "https://www.artoftheworldgallery.com/crypto/",
+   "name": "MOVA Gallery (formerly Art of the World)",
+   "site": "https://movagallery.com/crypto/",
    "status": "verified",
    "checked": "2026-12-30",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-art-of-the-world-gallery"
@@ -1581,9 +1581,9 @@
   {
    "id": 224,
    "name": "Immozu",
-   "site": "https://immozu.ch/terms-and-conditions/",
-   "status": "verified",
-   "checked": "2026-12-21",
+   "site": "https://rdap.nic.ch/domain/immozu.ch",
+   "status": "unverified",
+   "checked": "2026-12-30",
    "entry": "https://bitcoinionaire.com/vetted-index/#vi-immozu"
   },
   {
