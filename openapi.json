@@ -2,7 +2,7 @@
  "openapi": "3.1.0",
  "info": {
   "title": "Does it take Bitcoin? The Bitcoinionaire API",
-  "version": "2026-12-29",
+  "version": "2026-12-30",
   "description": "Static JSON, no key. Whether luxury companies say on their own websites that they take cryptocurrency, the terms that sellers publish, and house prices in Bitcoin. unverified means that no statement was found, which is not a refusal. Always show the date and link to the entry. /lookup.json is the older address and stays.",
   "license": {
    "name": "Free with credit to Bitcoinionaire and a link to the Index",
