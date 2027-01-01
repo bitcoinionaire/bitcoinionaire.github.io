@@ -1,0 +1,20 @@
+// Run: node test.mjs   Starts the server and calls each tool once against the live data.
+import { spawn } from "node:child_process";
+import { createInterface } from "node:readline";
+import { fileURLToPath } from "node:url";
+const p = spawn(process.execPath, [fileURLToPath(new URL("./does-it-take-bitcoin.mjs", import.meta.url))], { stdio: ["pipe", "pipe", "inherit"] });
+const wait = new Map();
+createInterface({ input: p.stdout }).on("line", l => { const m = JSON.parse(l); wait.get(m.id)?.(m); });
+let id = 0, bad = 0;
+const ask = (method, params) => new Promise(r => { wait.set(++id, r); p.stdin.write(JSON.stringify({ jsonrpc: "2.0", id, method, params }) + "\n"); });
+const check = (name, ok) => { console.log(ok ? "ok  " : "FAIL", name); if (!ok) bad++; };
+const text = async (name, args) => { const r = await ask("tools/call", { name, arguments: args }); return r.result.isError ? "" : r.result.content[0].text; };
+const { tools } = (await ask("tools/list")).result;
+check("three tools", tools.length === 3);
+check("every tool is marked read-only", tools.every(t => t.annotations.readOnlyHint === true && t.annotations.destructiveHint === false));
+check("does_it_take_crypto finds Rolex", /Rolex: takes crypto/.test(await text("does_it_take_crypto", { company: "Rolex" })));
+check("an unknown name is not a no", /says nothing either way/.test(await text("does_it_take_crypto", { company: "zzqq" })));
+check("crypto_payment_terms answers", /merchant/.test(await text("crypto_payment_terms", { company: "Villiers" })));
+check("list_companies finds yachts", /checked \d{4}/.test(await text("list_companies", { trade: "yachts" })));
+p.kill();
+process.exit(bad ? 1 : 0);

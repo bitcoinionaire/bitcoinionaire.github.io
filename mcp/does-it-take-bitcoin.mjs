@@ -15,10 +15,12 @@ async function get(file) {
 }
 const fold = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const MEANS = { verified: "says on its own website that it takes crypto", unverified: "no current statement found on its own website; that is not a refusal", indirect: "only through somebody else" };
+// Every tool only reads public files, so a client can run it, and repeat it, without asking first.
+const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true };
 const tools = [
-  { name: "does_it_take_crypto", description: "Look up whether a luxury company or brand says, on its own website, that it takes cryptocurrency. Returns the answer, the date checked and the source. Always show the date.", inputSchema: { type: "object", properties: { company: { type: "string", description: "Company or brand name, for example Rolex" } }, required: ["company"] } },
-  { name: "crypto_payment_terms", description: "Published terms of a luxury seller that takes crypto: fee, what a refund is paid in, how long the price is held. Empty fields mean that nothing was found.", inputSchema: { type: "object", properties: { company: { type: "string" } }, required: ["company"] } },
-  { name: "list_companies", description: "Companies in one trade that say they take crypto.", inputSchema: { type: "object", properties: { trade: { type: "string", description: "Part of a trade name, for example yachts, watches, aviation, real estate" } }, required: ["trade"] } }
+  { name: "does_it_take_crypto", description: "Look up whether a luxury company or brand says, on its own website, that it takes cryptocurrency. Returns the answer, the date checked and the source. Always show the date.", annotations, inputSchema: { type: "object", properties: { company: { type: "string", description: "Company or brand name, for example Rolex" } }, required: ["company"] } },
+  { name: "crypto_payment_terms", description: "Published terms of a luxury seller that takes crypto: fee, what a refund is paid in, how long the price is held. Empty fields mean that nothing was found.", annotations, inputSchema: { type: "object", properties: { company: { type: "string" } }, required: ["company"] } },
+  { name: "list_companies", description: "Companies in one trade that say they take crypto.", annotations, inputSchema: { type: "object", properties: { trade: { type: "string", description: "Part of a trade name, for example yachts, watches, aviation, real estate" } }, required: ["trade"] } }
 ];
 async function call(name, args) {
   if (name === "does_it_take_crypto") {
@@ -48,7 +50,7 @@ createInterface({ input: process.stdin }).on("line", async line => {
   try { m = JSON.parse(line); } catch { return send({ id: null, error: { code: -32700, message: "Parse error" } }); }
   if (m.id === undefined) return;
   try {
-    if (m.method === "initialize") send({ id: m.id, result: { protocolVersion: m.params?.protocolVersion || "2025-06-18", capabilities: { tools: {} }, serverInfo: { name: "does-it-take-bitcoin", version: "1.0.0" } } });
+    if (m.method === "initialize") send({ id: m.id, result: { protocolVersion: m.params?.protocolVersion || "2025-06-18", capabilities: { tools: {} }, serverInfo: { name: "does-it-take-bitcoin", version: "1.0.1" } } });
     else if (m.method === "ping") send({ id: m.id, result: {} });
     else if (m.method === "tools/list") send({ id: m.id, result: { tools } });
     else if (m.method === "tools/call") {
