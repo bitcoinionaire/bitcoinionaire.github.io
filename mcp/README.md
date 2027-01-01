@@ -8,7 +8,25 @@ A small server that lets an AI assistant look up whether a luxury company says, 
 - `crypto_payment_terms`: fee, refund rule and price hold, where the seller publishes them
 - `list_companies`: companies in one trade that say they take crypto
 
-**Install** (Node 18 or later). Download [does-it-take-bitcoin.mjs](does-it-take-bitcoin.mjs), read it, and add this to your client's settings:
+**Nothing to install.** If your assistant takes connectors by address, add:
+
+```
+https://bitcoinionaire.com/mcp
+```
+
+It is a streamable HTTP server. No key, no account.
+
+For a client that is set up by file:
+
+```json
+{
+  "mcpServers": {
+    "does-it-take-bitcoin": { "type": "http", "url": "https://bitcoinionaire.com/mcp" }
+  }
+}
+```
+
+**Or run it yourself** (Node 18 or later). Download [does-it-take-bitcoin.mjs](does-it-take-bitcoin.mjs), read it, and add this to your client's settings:
 
 ```json
 {
