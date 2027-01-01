@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bitcoinionaire.data/does-it-take-bitcoin",
+  "title": "Does It Take Bitcoin?",
+  "description": "Whether a luxury company says it takes crypto, with fees, refund terms, date and source.",
+  "version": "1.0.0",
+  "websiteUrl": "https://data.bitcoinionaire.com/api.html",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/bitcoinionaire/bitcoinionaire.github.io/releases/download/mcp-v1.0.0/does-it-take-bitcoin-mcp.mcpb",
+      "version": "1.0.0",
+      "fileSha256": "3385015a1a467d21e8106e724275ae206167e1af302f008d2e8b55d74f52186a",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.3",
+  "name": "does-it-take-bitcoin",
+  "display_name": "Does It Take Bitcoin?",
+  "version": "1.0.0",
+  "description": "Look up whether a luxury company says, on its own website, that it takes crypto.",
+  "long_description": "Answers come from Bitcoinionaire's free data files. Each answer carries the date we checked and a source. It sends nothing about you to us beyond the request for the public file.",
+  "author": { "name": "Bitcoinionaire", "email": "info@bitcoinionaire.com", "url": "https://bitcoinionaire.com/" },
+  "homepage": "https://data.bitcoinionaire.com/api.html",
+  "documentation": "https://data.bitcoinionaire.com/api.html",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.mjs",
+    "mcp_config": { "command": "node", "args": ["${__dirname}/server/index.mjs"] }
+  },
+  "tools": [
+    { "name": "does_it_take_crypto", "description": "Whether one company takes crypto, with the date checked and the source" },
+    { "name": "crypto_payment_terms", "description": "Fee, refund rule and price hold, where the seller publishes them" },
+    { "name": "list_companies", "description": "Companies in one trade that say they take crypto" }
+  ],
+  "compatibility": { "runtimes": { "node": ">=18.0.0" } },
+  "license": "MIT"
+}
