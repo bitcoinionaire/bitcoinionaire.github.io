@@ -1,0 +1,17 @@
+date,model,reference,case,rolex_us_price_usd,bitcoin_price_usd,price_in_bitcoin,source
+2027-01-01,Oyster Perpetual 41,134300,steel,7700,49100,0.157,https://www.rolex.com/en-us/watches/oyster-perpetual/m134300-0001
+2027-01-01,Explorer 36,124270,steel,8350,49100,0.170,https://www.rolex.com/en-us/watches/explorer/m124270-0001
+2027-01-01,Datejust 41,126300,steel,10100,49100,0.206,https://www.rolex.com/en-us/watches/datejust/m126300-0001
+2027-01-01,"Submariner, no date",124060,steel,11150,49100,0.227,https://www.rolex.com/en-us/watches/submariner/m124060-0001
+2027-01-01,Datejust 36,126234,steel and white gold,11300,49100,0.230,https://www.rolex.com/en-us/watches/datejust/m126234-0015
+2027-01-01,Submariner Date,126610LN,steel,12400,49100,0.253,https://www.rolex.com/en-us/watches/submariner/m126610ln-0001
+2027-01-01,GMT-Master II,126710BLNR,steel,13000,49100,0.265,https://www.rolex.com/en-us/watches/gmt-master-ii/m126710blnr-0003
+2027-01-01,Cosmograph Daytona,126500LN,steel,19100,49100,0.389,https://www.rolex.com/en-us/watches/cosmograph-daytona/m126500ln-0001
+2027-01-01,Day-Date 40,228238,yellow gold,50400,49100,1.03,https://www.rolex.com/en-us/watches/day-date/m228238-0042
+2027-01-01,Submariner Date,126618LN,yellow gold,50900,49100,1.04,https://www.rolex.com/en-us/watches/submariner/m126618ln-0002
+2027-01-01,Cosmograph Daytona,126508,yellow gold,55200,49100,1.12,https://www.rolex.com/en-us/watches/cosmograph-daytona/m126508-0008
+2024-01-05,Cosmograph Daytona,126500LN,steel,15100,42536.63,0.355,https://web.archive.org/web/20240105075003/https://www.rolex.com/en-us/watches/cosmograph-daytona/m126500ln-0001
+2026-01-13,Cosmograph Daytona,126500LN,steel,16900,87549.06,0.193,https://web.archive.org/web/20260113162923/https://www.rolex.com/en-us/watches/cosmograph-daytona/m126500ln-0001
+2024-01-28,Submariner,124060,steel,9100,42536.63,0.214,https://web.archive.org/web/20240128065621/https://www.rolex.com/en-us/watches/submariner/m124060-0001
+2025-01-14,Submariner,124060,steel,9200,93413.9,0.098,https://web.archive.org/web/20250114123106/https://www.rolex.com/en-us/watches/submariner/m124060-0001
+2026-01-23,Day-Date 40,228238,yellow gold,48000,87549.06,0.548,https://web.archive.org/web/20260123003842/https://www.rolex.com/en-us/watches/day-date/m228238-0042
